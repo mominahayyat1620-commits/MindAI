@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Mental AI Companion</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">✦</span>
+      <span>MindCompanion</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="https://62d3ba5ea5e60aa82e.gradio.live" target="_blank" class="nav-cta"><!--chatbot link goes here-->
+  Talk to AI
+</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ AI-Powered Mental Wellness</div>
+      <h1 class="hero-title">
+        Your Mental<br/>
+        <em>AI Companion</em>
+      </h1>
+      <p class="hero-sub">
+        A safe, intelligent space to talk, reflect, and heal. Our AI listens without judgment — available every hour, every day.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="document.getElementById('chat-section').scrollIntoView({behavior:'smooth'})">Start Conversation</button>
+        <a href="about.html" class="btn-outline">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Available</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Confidential</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Supportive</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-card card1">
+        <span class="card-icon">🧠</span>
+        <span>Mental Clarity</span>
+      </div>
+      <div class="floating-card card2">
+        <span class="card-icon">💬</span>
+        <span>Safe Conversations</span>
+      </div>
+      <div class="floating-card card3">
+        <span class="card-icon">🌿</span>
+        <span>Emotional Growth</span>
+      </div>
+      <div class="hero-circle">
+        <div class="inner-circle">
+          <span class="pulse-dot"></span>
+          <p>AI is<br/>listening</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="section-header">
+      <span class="section-tag">What We Offer</span>
+      <h2>Everything You Need<br/><em>to Feel Better</em></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🌙</div>
+        <h3>Always Available</h3>
+        <p>Whether it's 3AM or midday, your AI companion is always here — never tired, never distracted.</p>
+      </div>
+      <div class="feature-card featured">
+        <div class="feature-icon">🤝</div>
+        <h3>Empathetic Listening</h3>
+        <p>Our AI is trained to understand emotional context and respond with genuine care and compassion.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Private & Secure</h3>
+        <p>Your conversations are completely private. We believe mental health support should always be confidential.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📓</div>
+        <h3>Guided Reflection</h3>
+        <p>Prompts and exercises to help you understand your emotions, reduce anxiety, and build resilience.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌱</div>
+        <h3>Personal Growth</h3>
+        <p>Track your emotional journey and celebrate small wins as you grow stronger every single day.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🆘</div>
+        <h3>Crisis Support</h3>
+        <p>When things feel overwhelming, we provide gentle guidance and connect you to professional resources.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI CHAT SECTION -->
+  <!-- AI CHAT SECTION (DEMO ONLY) -->
+<section class="chat-section" id="chat-section">
+  <div class="chat-wrapper">
+    <div class="chat-intro">
+      <span class="section-tag">Live AI Demo</span>
+      <h2>Talk to Your<br/><em>Companion Now</em></h2>
+      <p>This is a demo conversation preview. Typing is disabled.</p>
+      <ul class="chat-tips">
+        <li>💭 See how conversations work</li>
+        <li>😰 Example emotional support</li>
+        <li>🌟 Sample guidance responses</li>
+        <li>💬 Preview interaction style</li>
+      </ul>
+    </div>
+
+    <div class="chat-box">
+      <div class="chat-header">
+        <span class="chat-status-dot"></span>
+        <span>MindCompanion AI</span>
+        <span class="chat-status-text">Online</span>
+      </div>
+
+      <!-- DEMO LABEL -->
+      <div class="demo-label">Demo Conversation (Preview Only)</div>
+
+      <!-- SAMPLE MESSAGES -->
+      <div class="chat-messages">
+
+        <div class="msg ai-msg">
+          <div class="msg-avatar">✦</div>
+          <div class="msg-bubble">
+            Hello! I'm your Mental AI Companion. How are you feeling today? 💙
+          </div>
+        </div>
+
+        <div class="msg user-msg">
+          <div class="msg-avatar">🙂</div>
+          <div class="msg-bubble">
+            I've been feeling really stressed lately.
+          </div>
+        </div>
+
+        <div class="msg ai-msg">
+          <div class="msg-avatar">✦</div>
+          <div class="msg-bubble">
+            I'm really glad you shared that. Do you want to talk about what's been causing the stress?
+          </div>
+        </div>
+
+        <div class="msg user-msg">
+          <div class="msg-avatar">🙂</div>
+          <div class="msg-bubble">
+            Mostly work and not getting enough rest.
+          </div>
+        </div>
+
+        <div class="msg ai-msg">
+          <div class="msg-avatar">✦</div>
+          <div class="msg-bubble">
+            That sounds exhausting. Even small steps like short breaks or improving sleep can help. You're not alone in this 💙
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DISABLED INPUT -->
+      <div class="chat-input-area demo-mode">
+        <input type="text" placeholder="Demo chat — typing disabled" disabled />
+        <button class="send-btn" disabled>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-content">
+      <h2>Ready to Start Your<br/><em>Wellness Journey?</em></h2>
+      <p>No signup required. Just open your heart and start talking.</p>
+     <a href="https://62d3ba5ea5e60aa82e.gradio.live" target="_blank" class="btn-primary large">
+  Begin Now — It's Free
+</a><!--chat bot goes here-->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="brand-icon">✦</span>
+        <span class="footer-name">MindCompanion</span>
+        <p>Your Mental AI Companion — a safe space for emotional support and mental wellness.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Crisis Resources</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Your Mental AI Companion. Built with 💙 for mental wellness.</p>
+      <p class="disclaimer">This is an AI tool and does not replace professional mental health care.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
